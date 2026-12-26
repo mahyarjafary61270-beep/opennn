@@ -1,0 +1,261 @@
+# Phoenix VPN — Windows x64 CI
+#
+# - test:    Go core and Flutter app checks (runs on every push and pull request).
+# - windows: builds Phoenix VPN for Windows x64 (portable zip + Setup exe) with
+#            Go, Flutter and Inno Setup on GitHub's Windows runner, and uploads
+#            the two files as the "phoenix-vpn-windows-x64" artifact.
+#            Runs on pushes to main, tags, and manual "Run workflow".
+# - release: on a tag "v<version>" (matching app/pubspec.yaml), publishes the
+#            built files to a GitHub Release with fixed names, which the README
+#            download links use:
+#              https://github.com/<owner>/<repo>/releases/latest/download/Phoenix-VPN-Windows-Setup-x64.exe
+#              https://github.com/<owner>/<repo>/releases/latest/download/Phoenix-VPN-Windows-x64.zip
+#
+# No secret is required to build or publish. Optional secrets:
+#   PHOENIX_VPN_SIGNING_KEY   Ed25519 update signing key (base64). Without it the
+#                             build works and is published unsigned; auto-update
+#                             stays off for unsigned builds.
+#   PROFILE_MODULE_REPO, PROFILE_MODULE_KEY, PROFILE_RELAY_KEY
+#                             Optional build profile; without them the ordinary
+#                             client is built.
+name: Build Windows x64
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      - 'LICENSE'
+      - '.gitignore'
+      - '.gitattributes'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
+
+env:
+  FLUTTER_VERSION: 3.50.2
+
+jobs:
+  # Advisory checks: kept out of the release's dependency chain so a tag still
+  # produces downloadable installers if a non-build check fails.
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Version and update manifest
+        shell: bash
+        run: |
+          v="$(sed -n 's/^version:[[:space:]]*\([0-9]*\.[0-9]*\.[0-9]*\).*/\1/p' app/pubspec.yaml)"
+          if [ -z "$v" ]; then
+            echo "::error::No version in app/pubspec.yaml"
+            exit 1
+          fi
+          if [[ "$GITHUB_REF" == refs/tags/* && "$GITHUB_REF_NAME" != "v$v" ]]; then
+            echo "::error::tag $GITHUB_REF_NAME does not match app/pubspec.yaml ($v)"
+            exit 1
+          fi
+          if ! jq -e 'type == "object" and has("windows")
+            and all(to_entries[]; .key == "windows"
+              and (.value | type == "string" and test("^[0-9]+\\.[0-9]+\\.[0-9]+$")))' .github/updates.json >/dev/null; then
+            echo "::error::.github/updates.json must be an object with a single \"windows\" key holding a major.minor.patch version"
+            exit 1
+          fi
+          latest="$(jq -r '.windows' .github/updates.json)"
+          newest="$(printf '%s\n%s\n' "$v" "$latest" | sort -V | tail -1)"
+          if [ "$newest" != "$v" ]; then
+            echo "::error::.github/updates.json offers $latest, newer than app/pubspec.yaml ($v)"
+            exit 1
+          fi
+          echo "Phoenix VPN $v (update manifest: $latest)"
+
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: core/go.mod
+          cache-dependency-path: core/go.sum
+
+      - name: Core checks
+        working-directory: core
+        run: |
+          go vet ./...
+          go test ./...
+          # The TUN stack's tests need sing-tun's gVisor stack.
+          go vet -tags with_gvisor ./internal/tunstack/
+          go test -tags with_gvisor ./internal/tunstack/
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - name: Relay worker syntax
+        run: node --check docs/relay/cloudflare/worker.js
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+
+      - name: App checks
+        working-directory: app
+        run: |
+          flutter pub get
+          flutter analyze
+          flutter test
+
+  windows:
+    runs-on: windows-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Read version
+        id: version
+        shell: pwsh
+        run: |
+          $match = Select-String -Path app/pubspec.yaml -Pattern '^version:\s*(\d+\.\d+\.\d+)'
+          if (-not $match) { throw 'No version in app/pubspec.yaml' }
+          $v = $match.Matches[0].Groups[1].Value
+          if ($env:GITHUB_REF -like 'refs/tags/*' -and $env:GITHUB_REF_NAME -ne "v$v") {
+            throw "tag $($env:GITHUB_REF_NAME) does not match app/pubspec.yaml ($v)"
+          }
+          "version=$v" >> $env:GITHUB_OUTPUT
+          Write-Host "Phoenix VPN $v"
+
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: core/go.mod
+          cache-dependency-path: core/go.sum
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+
+      - name: Inno Setup
+        run: choco upgrade innosetup -y --no-progress
+
+      # The WARP engine (Aether) for Windows, pinned and checksum-verified by
+      # .github/actions/warp-engine. Optional at runtime; harmless if absent.
+      - name: WARP engine
+        uses: ./.github/actions/warp-engine
+        with:
+          platforms: windows-x86_64.zip=windows-x64
+
+      # Optional build profile: does nothing unless all three secrets exist.
+      - name: Build profile
+        uses: ./.github/actions/build-profile
+        with:
+          repository: ${{ secrets.PROFILE_MODULE_REPO }}
+          ssh-key: ${{ secrets.PROFILE_MODULE_KEY }}
+          key: ${{ secrets.PROFILE_RELAY_KEY }}
+
+      - name: Build Windows x64 app, core, TUN service and installer
+        shell: pwsh
+        env:
+          # Optional: updates are signed only when this secret is configured.
+          PHOENIX_VPN_SIGNING_KEY: ${{ secrets.PHOENIX_VPN_SIGNING_KEY }}
+          PHOENIX_PROFILE_KEY: ${{ secrets.PROFILE_RELAY_KEY }}
+        run: ./scripts/build-windows.ps1
+
+      - name: Collect release files
+        shell: pwsh
+        run: |
+          $v = '${{ steps.version.outputs.version }}'
+          New-Item -ItemType Directory -Force out | Out-Null
+          Copy-Item "dist/Phoenix-VPN-$v-Windows-x64.zip" "out/Phoenix-VPN-Windows-x64.zip"
+          Copy-Item "dist/Phoenix-VPN-$v-Windows-Setup-x64.exe" "out/Phoenix-VPN-Windows-Setup-x64.exe"
+          Get-ChildItem out | Select-Object Name, Length
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: phoenix-vpn-windows-x64
+          path: out/*
+          if-no-files-found: error
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: windows
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Download Windows build
+        uses: actions/download-artifact@v8
+        with:
+          name: phoenix-vpn-windows-x64
+          path: release
+
+      - name: Checksums
+        working-directory: release
+        run: |
+          sha256sum * > SHA256SUMS.txt
+          printf '# Phoenix VPN version: %s\n' "${GITHUB_REF_NAME#v}" >> SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: core/go.mod
+          cache-dependency-path: core/go.sum
+
+      # Signs SHA256SUMS.txt when the release key is configured. Without the
+      # secret the release is still published (unsigned; auto-update stays off).
+      - name: Sign checksums (optional)
+        working-directory: core
+        env:
+          PHOENIX_VPN_SIGNING_KEY: ${{ secrets.PHOENIX_VPN_SIGNING_KEY }}
+        run: |
+          if [ -z "$PHOENIX_VPN_SIGNING_KEY" ]; then
+            echo "::warning::PHOENIX_VPN_SIGNING_KEY is not set: publishing an unsigned release; installed copies will not auto-update from it."
+            exit 0
+          fi
+          go run ./tools/sign ../release/SHA256SUMS.txt
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > notes.md <<'EOF'
+          <div dir="rtl">
+
+          ## دانلود Phoenix VPN برای ویندوز
+
+          | فایل | توضیح |
+          | --- | --- |
+          | `Phoenix-VPN-Windows-Setup-x64.exe` | نصب‌کننده ویندوز (پیشنهادی) |
+          | `Phoenix-VPN-Windows-x64.zip` | نسخه پرتابل بدون نصب |
+          | `SHA256SUMS.txt` | هش SHA-256 فایل‌ها برای بررسی سلامت دانلود |
+
+          **ساخته شده توسط مهیار** · ویندوز ۱۰ (1607) یا جدیدتر · ۶۴ بیتی
+
+          </div>
+
+          ## English
+
+          Windows x64 build of **Phoenix VPN** — install with `Phoenix-VPN-Windows-Setup-x64.exe` or unzip `Phoenix-VPN-Windows-x64.zip` and run `phoenix-vpn.exe`.
+
+          Made by **Mahyar**.
+          EOF
+          if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" release/* --repo "$GITHUB_REPOSITORY" --clobber
+            gh release edit "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" \
+              --title "Phoenix VPN ${{ needs.windows.outputs.version }}" --notes-file notes.md
+          else
+            gh release create "$GITHUB_REF_NAME" release/* \
+              --repo "$GITHUB_REPOSITORY" \
+              --title "Phoenix VPN ${{ needs.windows.outputs.version }}" \
+              --notes-file notes.md
+          fi

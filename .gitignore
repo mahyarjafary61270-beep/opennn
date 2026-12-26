@@ -1,0 +1,68 @@
+# Builds. dist/ may hold a data folder with account credentials.
+/dist/
+*.exe
+*.aar
+*.apk
+*.aab
+*.ipa
+*.dmg
+*.msix
+/core/cmd/phoenix-vpn-core/phoenix-vpn-core
+/core/phoenix-vpn-core*
+# The Windows resources (icon, version) of the core and the TUN service,
+# made by the build: go generate ./cmd/phoenix-vpn-core ./cmd/phoenix-vpn-tun
+/core/cmd/phoenix-vpn-core/rsrc_windows_*.syso
+/core/cmd/phoenix-vpn-tun/rsrc_windows_*.syso
+/core/cmd/phoenix-vpn-tun/phoenix-vpn-tun
+# Update signing keys (tools/sign) never go into the repository.
+*.signing-key
+
+# Portable data folders (config, account credentials, tokens, logs).
+data/
+user-data/
+h3-test-data/
+# scripts/h3-test.py writes its report next to itself.
+/scripts/report.txt
+
+# Secrets, wherever they end up.
+credentials.json
+secret.key
+local-api.token
+dashboard.key
+*.jks
+*.keystore
+key.properties
+.env
+.env.*
+*.pem
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
+
+# Logs
+*.log
+logs/
+
+# Go tooling output
+*.test
+*.out
+*.prof
+coverage.*
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.iml
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# The WARP engine's binaries (core/internal/warp), built by CI or put there
+# by hand for a local build.
+/third_party/aether/
