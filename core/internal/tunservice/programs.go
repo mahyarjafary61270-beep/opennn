@@ -6,8 +6,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/tunapi"
 )
 
 // Programs that skip the VPN (tunapi.Program, the core's tun.programs): the

@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/routing"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/securefile"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/routing"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/securefile"
 )
 
 // writeTestGeoIP writes a geoip.dat with the given tags and networks into

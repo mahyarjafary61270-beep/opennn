@@ -15,9 +15,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/tun"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/tunapi"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/tunstack"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/tun"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/tunstack"
 )
 
 // fakeDevice stands for the adapter.

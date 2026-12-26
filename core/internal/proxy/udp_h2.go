@@ -18,8 +18,8 @@ import (
 	"golang.org/x/net/http2"
 	"golang.org/x/net/http2/hpack"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/controlplane"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
 )
 
 // CONNECT-UDP (RFC 9298) over HTTP/2: Mozilla's proxy carries UDP in an

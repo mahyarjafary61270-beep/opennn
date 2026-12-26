@@ -7,10 +7,10 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/accounts"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/config"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/guardian"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/accounts"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/guardian"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
 )
 
 // Files the service keeps in its data folder.

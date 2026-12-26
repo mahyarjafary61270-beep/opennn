@@ -19,7 +19,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/egress"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/egress"
 )
 
 // Result is what a check found.

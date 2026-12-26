@@ -6,7 +6,7 @@ import (
 	"runtime/debug"
 	"strings"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
 )
 
 // A crash ends the app's process before anything reaches the log: a Go

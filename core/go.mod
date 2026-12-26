@@ -1,4 +1,4 @@
-module github.com/mahyarrt5423r686/phoenix-vpn/core
+module github.com/mahyarjafary61270-beep/opennn/core
 
 go 1.27.2
 

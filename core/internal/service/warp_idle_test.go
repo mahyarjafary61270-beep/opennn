@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/config"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/proxy"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/warp"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/warp"
 )
 
 // fakeWarp makes this test binary stand in for the WARP engine: "ready"

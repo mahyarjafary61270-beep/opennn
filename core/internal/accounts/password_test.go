@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/fxa"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/fxa"
 )
 
 func TestPasswordIsEncryptedAndSurvivesTokenUpdates(t *testing.T) {

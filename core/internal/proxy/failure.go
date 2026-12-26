@@ -11,9 +11,9 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/accounts"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/fxa"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/guardian"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/accounts"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/fxa"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/guardian"
 )
 
 // Failure codes say why a connection through Mozilla failed, so the apps

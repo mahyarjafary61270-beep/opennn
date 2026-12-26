@@ -14,8 +14,8 @@ import (
 
 	utls "github.com/refraction-networking/utls"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/evasion"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/evasion"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
 )
 
 // A way may list several server names for the engine's TLS handshakes

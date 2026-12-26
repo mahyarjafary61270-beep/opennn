@@ -13,8 +13,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/egress"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/egress"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
 )
 
 // The SOCKS5 port also serves HTTP proxy clients (the Windows system proxy

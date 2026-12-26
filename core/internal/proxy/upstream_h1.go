@@ -15,8 +15,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/controlplane"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
 )
 
 var errProxyHTTP1Unavailable = errors.New("proxy did not take HTTP/1.1")

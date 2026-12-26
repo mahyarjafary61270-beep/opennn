@@ -12,7 +12,7 @@ import (
 
 	"golang.org/x/net/dns/dnsmessage"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/resolver"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/resolver"
 )
 
 // startTestDNS answers every A query with ip.

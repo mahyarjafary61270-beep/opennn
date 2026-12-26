@@ -12,7 +12,7 @@ body:
     attributes:
       label: Search first
       options:
-        - label: I searched the [existing issues](https://github.com/mahyarrt5423r686/phoenix-vpn/issues?q=is%3Aissue) and found none like mine
+        - label: I searched the [existing issues](https://github.com/mahyarjafary61270-beep/opennn/issues?q=is%3Aissue) and found none like mine
           required: true
 
   - type: dropdown

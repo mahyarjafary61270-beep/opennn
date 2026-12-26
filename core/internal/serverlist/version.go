@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/controlplane"
 )
 
 // productDetailsURL lists Mozilla's current Firefox versions.

@@ -4,11 +4,11 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/version"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/version"
 )
 
 // projectURL is where people find the app this service belongs to.
-const projectURL = "https://github.com/mahyarrt5423r686/phoenix-vpn"
+const projectURL = "https://github.com/mahyarjafary61270-beep/opennn"
 
 // intro is what the service says when it is started with no command, as
 // someone does who opens it by hand: what it is.

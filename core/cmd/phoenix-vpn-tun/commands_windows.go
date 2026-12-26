@@ -4,7 +4,7 @@ import (
 	"errors"
 	"strconv"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/tunservice"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/tunservice"
 )
 
 // runPlatform runs the commands an update and an uninstall from inside the

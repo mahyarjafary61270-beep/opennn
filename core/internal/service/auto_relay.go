@@ -15,16 +15,16 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/config"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/controlplane"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/guardian"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/update"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/guardian"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/update"
 )
 
 const (
-	relayManifestURL    = "https://raw.githubusercontent.com/mahyarrt5423r686/phoenix-vpn/main/.github/updates.json"
-	relayManifestMirror = "https://cdn.jsdelivr.net/gh/mahyarrt5423r686/phoenix-vpn@main/.github/updates.json"
+	relayManifestURL    = "https://raw.githubusercontent.com/mahyarjafary61270-beep/opennn/main/.github/updates.json"
+	relayManifestMirror = "https://cdn.jsdelivr.net/gh/mahyarjafary61270-beep/opennn@main/.github/updates.json"
 	autoRelayBudget     = 20 * time.Second
 	relayProbeTimeout   = 4 * time.Second
 	maxRelayManifest    = 512 * 1024

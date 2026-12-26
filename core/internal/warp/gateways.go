@@ -6,8 +6,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/evasion"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/evasion"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
 )
 
 // The engine tries the gateways it is handed one after another, 5 s each

@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/controlplane"
 )
 
 // DeviceName is how this program appears in the account's connected

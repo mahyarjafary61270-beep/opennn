@@ -20,8 +20,8 @@ import (
 	"github.com/tc-hib/winres"
 	winversion "github.com/tc-hib/winres/version"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/desktop"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/version"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/desktop"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/version"
 )
 
 // program is what each executable's version information says.

@@ -9,11 +9,11 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/config"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/proxy"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/serverlist"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/warp"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/serverlist"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/warp"
 )
 
 // errNoAccounts reports that the service has no enabled account to use.

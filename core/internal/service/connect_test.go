@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/netcheck"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/netcheck"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/proxy"
 )
 
 func shortConnectWindow(t *testing.T) {

@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/appimage"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/appimage"
 )
 
 // pkexec's exit statuses for the prompt (pkexec(1)).

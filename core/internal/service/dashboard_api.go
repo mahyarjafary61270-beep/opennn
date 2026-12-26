@@ -13,14 +13,14 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/accounts"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/config"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/netstate"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/proxy"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/serverlist"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/update"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/version"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/accounts"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/netstate"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/serverlist"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/update"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/version"
 )
 
 type proxyView struct {

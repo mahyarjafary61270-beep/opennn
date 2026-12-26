@@ -12,13 +12,13 @@ import (
 
 	"golang.org/x/term"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/accounts"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/config"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/fxa"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/guardian"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/proxy"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/service"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/accounts"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/fxa"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/guardian"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/service"
 )
 
 // runAddAccount signs in interactively and stores the account at the end
@@ -311,7 +311,7 @@ func interactiveSignIn() (*fxa.TokenResponse, string, string) {
 
 // accountTransferGuide explains signing in with the app's browser page
 // and moving the account to a device without one.
-const accountTransferGuide = "https://github.com/mahyarrt5423r686/phoenix-vpn/blob/main/docs/BROWSER-SIGNIN.md"
+const accountTransferGuide = "https://github.com/mahyarjafary61270-beep/opennn/blob/main/docs/BROWSER-SIGNIN.md"
 
 // printBlockedHint suggests the app's browser sign-in when Fastly's bot
 // check keeps refusing the terminal one.

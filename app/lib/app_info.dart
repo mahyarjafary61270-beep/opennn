@@ -15,7 +15,7 @@ const appVersion = String.fromEnvironment('APP_VERSION', defaultValue: '0.0.0');
 
 /// The GitHub repository, "owner/name", for the source link and the update
 /// check.
-const githubRepo = 'mahyarrt5423r686/phoenix-vpn';
+const githubRepo = 'mahyarjafary61270-beep/opennn';
 
 /// The update manifest and its mirror. A build may name others
 /// (--dart-define=UPDATE_MANIFEST_URL=..., UPDATE_MANIFEST_MIRROR=...) to
@@ -23,11 +23,11 @@ const githubRepo = 'mahyarrt5423r686/phoenix-vpn';
 /// the one every installed app reads.
 const updateManifestUrl = String.fromEnvironment(
   'UPDATE_MANIFEST_URL',
-  defaultValue: 'https://raw.githubusercontent.com/mahyarrt5423r686/phoenix-vpn/main/.github/updates.json',
+  defaultValue: 'https://raw.githubusercontent.com/mahyarjafary61270-beep/opennn/main/.github/updates.json',
 );
 const updateManifestMirror = String.fromEnvironment(
   'UPDATE_MANIFEST_MIRROR',
-  defaultValue: 'https://cdn.jsdelivr.net/gh/mahyarrt5423r686/phoenix-vpn@main/.github/updates.json',
+  defaultValue: 'https://cdn.jsdelivr.net/gh/mahyarjafary61270-beep/opennn@main/.github/updates.json',
 );
 
 /// A release server used instead of GitHub, to try updates with a local

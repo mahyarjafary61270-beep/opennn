@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/routing"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/routing"
 )
 
 func TestLoadCreatesDefaultConfig(t *testing.T) {

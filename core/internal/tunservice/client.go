@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/tunapi"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/version"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/version"
 )
 
 // The commands an ordinary user runs: the app (installing on the first TUN

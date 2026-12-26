@@ -20,8 +20,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/egress"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/egress"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/tunapi"
 )
 
 // TestEndToEnd runs a TUN for real, on a computer whose network it may

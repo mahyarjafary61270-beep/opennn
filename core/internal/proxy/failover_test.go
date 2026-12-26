@@ -12,10 +12,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/accounts"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/fxa"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/guardian"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/serverlist"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/accounts"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/fxa"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/guardian"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/serverlist"
 )
 
 // failoverCountries has Germany with two servers in Berlin and one in

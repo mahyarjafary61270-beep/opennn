@@ -9,9 +9,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/config"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/proxy"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/resolver"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/resolver"
 )
 
 const dnsTestTimeout = 8 * time.Second

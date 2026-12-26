@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/resolver"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/resolver"
 )
 
 // A sign-in the DNS servers failed, with the system's DNS off, says so.

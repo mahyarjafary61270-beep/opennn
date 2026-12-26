@@ -13,11 +13,11 @@ import (
 
 	"golang.org/x/term"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/desktop"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/service"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/update"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/version"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/desktop"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/service"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/update"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/version"
 )
 
 func main() {

@@ -5,8 +5,8 @@ import (
 	"net"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/tunapi"
 )
 
 // serve listens on the service's channel for the users that users names,

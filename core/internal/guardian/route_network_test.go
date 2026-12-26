@@ -3,8 +3,8 @@ package guardian
 import (
 	"testing"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/netstate"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/resolver"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/netstate"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/resolver"
 )
 
 // The route is remembered by the network's operator when known, which a

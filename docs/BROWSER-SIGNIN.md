@@ -9,7 +9,7 @@ Google or Apple sign-in (no password) also need this method.
 ## 1. Sign in inside the app
 
 1. Install **Phoenix VPN** for Windows from the
-   [latest release](https://github.com/mahyarrt5423r686/phoenix-vpn/releases/latest).
+   [latest release](https://github.com/mahyarjafary61270-beep/opennn/releases/latest).
 2. Open **Accounts** and change **Sign-in method** from the default,
    **Sign in directly**, to **Sign in with the browser**.
 3. Press **Add account** and finish signing in on Mozilla's page. Any

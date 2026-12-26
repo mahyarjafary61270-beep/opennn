@@ -5,10 +5,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/netcheck"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/netstate"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/proxy"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/resolver"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/netcheck"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/netstate"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/resolver"
 )
 
 // failureCode is proxy.FailureCode for err, made sure for failures that may

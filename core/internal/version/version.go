@@ -9,7 +9,7 @@ import (
 // dashboard, the status screen, the tray tooltip, and -version. The build
 // sets it from app/pubspec.yaml (scripts/build-*.ps1):
 //
-//	-ldflags "-X github.com/mahyarrt5423r686/phoenix-vpn/core/internal/version.Current=1.1.0"
+//	-ldflags "-X github.com/mahyarjafary61270-beep/opennn/core/internal/version.Current=1.1.0"
 //
 // "0.0.0" is a development build.
 var Current = "0.0.0"

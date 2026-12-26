@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/proxy"
 )
 
 // A test that fails while the network settles runs again until it passes;

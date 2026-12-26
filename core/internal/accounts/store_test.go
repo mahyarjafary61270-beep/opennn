@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/fxa"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/fxa"
 )
 
 // The manager's saves keep the device record that another writer stored

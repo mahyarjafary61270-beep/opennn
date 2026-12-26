@@ -4,10 +4,10 @@
 
 <br>
 
-[![Build Windows x64](https://img.shields.io/github/actions/workflow/status/mahyarrt5423r686/phoenix-vpn/build.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Windows%20CI)](https://github.com/mahyarrt5423r686/phoenix-vpn/actions/workflows/build.yml)
-[![Latest release](https://img.shields.io/github/v/release/mahyarrt5423r686/phoenix-vpn?style=for-the-badge&logo=github&label=Release&color=f4b740)](https://github.com/mahyarrt5423r686/phoenix-vpn/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/mahyarrt5423r686/phoenix-vpn/total?style=for-the-badge&logo=github&label=Downloads&color=2ed3c6)](https://github.com/mahyarrt5423r686/phoenix-vpn/releases)
-[![License](https://img.shields.io/github/license/mahyarrt5423r686/phoenix-vpn?style=for-the-badge&label=License&color=8b5cf6)](LICENSE)
+[![Build Windows x64](https://img.shields.io/github/actions/workflow/status/mahyarjafary61270-beep/opennn/build.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Windows%20CI)](https://github.com/mahyarjafary61270-beep/opennn/actions/workflows/build.yml)
+[![Latest release](https://img.shields.io/github/v/release/mahyarjafary61270-beep/opennn?style=for-the-badge&logo=github&label=Release&color=f4b740)](https://github.com/mahyarjafary61270-beep/opennn/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/mahyarjafary61270-beep/opennn/total?style=for-the-badge&logo=github&label=Downloads&color=2ed3c6)](https://github.com/mahyarjafary61270-beep/opennn/releases)
+[![License](https://img.shields.io/github/license/mahyarjafary61270-beep/opennn?style=for-the-badge&label=License&color=8b5cf6)](LICENSE)
 
 [![Windows x64](https://img.shields.io/badge/Windows-x64-0b1020?style=for-the-badge&logo=windows11&logoColor=f4b740)](#-دانلود)
 [![Flutter](https://img.shields.io/badge/Flutter-3.50-0b1020?style=for-the-badge&logo=flutter&logoColor=2ed3c6)](https://flutter.dev)
@@ -32,7 +32,7 @@
 
 ## ✦ دانلود
 
-آخرین نسخه از صفحهٔ [Releases](https://github.com/mahyarrt5423r686/phoenix-vpn/releases/latest) قابل دریافت است:
+آخرین نسخه از صفحهٔ [Releases](https://github.com/mahyarjafary61270-beep/opennn/releases/latest) قابل دریافت است:
 
 <table align="center">
 <tr>
@@ -40,20 +40,20 @@
 <th>توضیح</th>
 </tr>
 <tr>
-<td><a href="https://github.com/mahyarrt5423r686/phoenix-vpn/releases/latest/download/Phoenix-VPN-Windows-Setup-x64.exe"><img src="https://img.shields.io/badge/Setup-x64-f4b740?style=for-the-badge&logo=windows11&logoColor=0b1020" alt="دانلود Setup x64"></a></td>
+<td><a href="https://github.com/mahyarjafary61270-beep/opennn/releases/latest/download/Phoenix-VPN-Windows-Setup-x64.exe"><img src="https://img.shields.io/badge/Setup-x64-f4b740?style=for-the-badge&logo=windows11&logoColor=0b1020" alt="دانلود Setup x64"></a></td>
 <td><b>نصب‌کنندهٔ ویندوز (پیشنهادی)</b> — نصب آسان، ساخت میان‌بر و ثبت برنامه در لیست برنامه‌های نصب‌شده</td>
 </tr>
 <tr>
-<td><a href="https://github.com/mahyarrt5423r686/phoenix-vpn/releases/latest/download/Phoenix-VPN-Windows-x64.zip"><img src="https://img.shields.io/badge/Portable-x64-2ed3c6?style=for-the-badge&logo=windows11&logoColor=0b1020" alt="دانلود نسخه پرتابل"></a></td>
+<td><a href="https://github.com/mahyarjafary61270-beep/opennn/releases/latest/download/Phoenix-VPN-Windows-x64.zip"><img src="https://img.shields.io/badge/Portable-x64-2ed3c6?style=for-the-badge&logo=windows11&logoColor=0b1020" alt="دانلود نسخه پرتابل"></a></td>
 <td><b>نسخهٔ پرتابل</b> — فایل ZIP را در هر مسیری استخراج کنید و <code>phoenix-vpn.exe</code> را اجرا کنید</td>
 </tr>
 <tr>
-<td><a href="https://github.com/mahyarrt5423r686/phoenix-vpn/releases/latest/download/SHA256SUMS.txt"><img src="https://img.shields.io/badge/Checksums-SHA256-8b5cf6?style=for-the-badge&logo=shield&logoColor=white" alt="SHA256SUMS.txt"></a></td>
+<td><a href="https://github.com/mahyarjafary61270-beep/opennn/releases/latest/download/SHA256SUMS.txt"><img src="https://img.shields.io/badge/Checksums-SHA256-8b5cf6?style=for-the-badge&logo=shield&logoColor=white" alt="SHA256SUMS.txt"></a></td>
 <td>فایل‌های هش SHA-256 برای اطمینان از سالم بودن دانلود</td>
 </tr>
 </table>
 
-> **نسخهٔ بدون انتشار؟** اگر هنوز نسخه‌ای در Releases نبوده، وارد تب [Actions](https://github.com/mahyarrt5423r686/phoenix-vpn/actions/workflows/build.yml) شوید، آخرین اجرای موفق `Build Windows x64` را باز کنید و از بخش **Artifacts** فایل `phoenix-vpn-windows-x64` را دانلود کنید.
+> **نسخهٔ بدون انتشار؟** اگر هنوز نسخه‌ای در Releases نبوده، وارد تب [Actions](https://github.com/mahyarjafary61270-beep/opennn/actions/workflows/build.yml) شوید، آخرین اجرای موفق `Build Windows x64` را باز کنید و از بخش **Artifacts** فایل `phoenix-vpn-windows-x64` را دانلود کنید.
 
 ## ✦ ویژگی‌ها
 
@@ -143,7 +143,7 @@ phoenix-vpn/
 
 **Phoenix VPN** — ساخته شده توسط **مهیار** ❤️
 
-[گزارش مشکل](https://github.com/mahyarrt5423r686/phoenix-vpn/issues) · [دریافت آخرین نسخه](https://github.com/mahyarrt5423r686/phoenix-vpn/releases/latest) · [مخزن پروژه](https://github.com/mahyarrt5423r686/phoenix-vpn)
+[گزارش مشکل](https://github.com/mahyarjafary61270-beep/opennn/issues) · [دریافت آخرین نسخه](https://github.com/mahyarjafary61270-beep/opennn/releases/latest) · [مخزن پروژه](https://github.com/mahyarjafary61270-beep/opennn)
 
 </div>
 
@@ -169,15 +169,15 @@ phoenix-vpn/
 
 ### Downloads
 
-Grab the latest release from the [Releases page](https://github.com/mahyarrt5423r686/phoenix-vpn/releases/latest):
+Grab the latest release from the [Releases page](https://github.com/mahyarjafary61270-beep/opennn/releases/latest):
 
 | File | What it is |
 | --- | --- |
-| [`Phoenix-VPN-Windows-Setup-x64.exe`](https://github.com/mahyarrt5423r686/phoenix-vpn/releases/latest/download/Phoenix-VPN-Windows-Setup-x64.exe) | Windows installer (recommended) |
-| [`Phoenix-VPN-Windows-x64.zip`](https://github.com/mahyarrt5423r686/phoenix-vpn/releases/latest/download/Phoenix-VPN-Windows-x64.zip) | Portable ZIP — extract anywhere and run `phoenix-vpn.exe` |
-| [`SHA256SUMS.txt`](https://github.com/mahyarrt5423r686/phoenix-vpn/releases/latest/download/SHA256SUMS.txt) | SHA-256 checksums for the release files |
+| [`Phoenix-VPN-Windows-Setup-x64.exe`](https://github.com/mahyarjafary61270-beep/opennn/releases/latest/download/Phoenix-VPN-Windows-Setup-x64.exe) | Windows installer (recommended) |
+| [`Phoenix-VPN-Windows-x64.zip`](https://github.com/mahyarjafary61270-beep/opennn/releases/latest/download/Phoenix-VPN-Windows-x64.zip) | Portable ZIP — extract anywhere and run `phoenix-vpn.exe` |
+| [`SHA256SUMS.txt`](https://github.com/mahyarjafary61270-beep/opennn/releases/latest/download/SHA256SUMS.txt) | SHA-256 checksums for the release files |
 
-If no release exists yet, run the **Build Windows x64** workflow from the [Actions tab](https://github.com/mahyarrt5423r686/phoenix-vpn/actions/workflows/build.yml) and download the `phoenix-vpn-windows-x64` artifact.
+If no release exists yet, run the **Build Windows x64** workflow from the [Actions tab](https://github.com/mahyarjafary61270-beep/opennn/actions/workflows/build.yml) and download the `phoenix-vpn-windows-x64` artifact.
 
 ### Build from source
 

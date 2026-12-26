@@ -6,9 +6,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/evasion"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/warp"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/evasion"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/warp"
 )
 
 // The WARP engine may be readied ahead of time, while Mozilla works, when

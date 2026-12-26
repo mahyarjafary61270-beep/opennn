@@ -14,7 +14,7 @@ import (
 // relayKey is stamped in by the official build and is written in no
 // repository:
 //
-//	-ldflags "-X github.com/mahyarrt5423r686/phoenix-vpn/core/internal/evasion.relayKey=<hex>"
+//	-ldflags "-X github.com/mahyarjafary61270-beep/opennn/core/internal/evasion.relayKey=<hex>"
 //
 // 64 hex characters, as the key file holds them. A build without it
 // authorizes nothing, so it simply does not use shared endpoints.

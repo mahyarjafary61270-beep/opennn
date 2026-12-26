@@ -24,8 +24,8 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'go generate failed (phoenix-vpn-tun)' }
 
     # windowsgui: no console window when the app or Setup starts it.
-    $ldflags = "-s -w -H windowsgui -X github.com/mahyarrt5423r686/phoenix-vpn/core/internal/version.Current=$Version"
-    if ($public) { $ldflags += " -X github.com/mahyarrt5423r686/phoenix-vpn/core/internal/signing.Key=$public" }
+    $ldflags = "-s -w -H windowsgui -X github.com/mahyarjafary61270-beep/opennn/core/internal/version.Current=$Version"
+    if ($public) { $ldflags += " -X github.com/mahyarjafary61270-beep/opennn/core/internal/signing.Key=$public" }
     $exe = Join-Path $Out 'phoenix-vpn-tun.exe'
     go build -tags with_gvisor -trimpath -ldflags $ldflags -o $exe ./cmd/phoenix-vpn-tun
     if ($LASTEXITCODE -ne 0) { throw 'go build failed (phoenix-vpn-tun)' }

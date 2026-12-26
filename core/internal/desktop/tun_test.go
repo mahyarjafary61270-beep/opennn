@@ -12,12 +12,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/config"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/portowner"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/proxy"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/service"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/tunapi"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/version"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/portowner"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/service"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/version"
 )
 
 // fakeHost is the daemon as tunSync sees it, recording what it was told.

@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/securefile"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/securefile"
 )
 
 // AppListURLs are where a region's phone apps that should connect directly

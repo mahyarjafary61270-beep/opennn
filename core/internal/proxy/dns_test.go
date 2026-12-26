@@ -13,7 +13,7 @@ import (
 
 	"golang.org/x/net/dns/dnsmessage"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/routing"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/routing"
 )
 
 func dnsQuery(t *testing.T, id uint16, host string, qtype dnsmessage.Type) []byte {

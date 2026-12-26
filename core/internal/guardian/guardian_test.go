@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/controlplane"
 )
 
 func TestFetchProxyPassSendsNoCacheAndAnchorsExpiry(t *testing.T) {

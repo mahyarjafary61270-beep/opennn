@@ -5,8 +5,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/config"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/warp"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/warp"
 )
 
 // The fingerprints the settings take are the ones the engine has, and one

@@ -91,7 +91,7 @@ go build -trimpath -o dist\phoenix-vpn-core.exe ./cmd/phoenix-vpn-core
 That build stamps version `0.0.0` and no update key (it will not take
 updates). For a versioned build add the release stamps, as
 `scripts/build-windows.ps1` does:
-`-ldflags "-X github.com/mahyarrt5423r686/phoenix-vpn/core/internal/version.Current=<version> -X github.com/mahyarrt5423r686/phoenix-vpn/core/internal/signing.Key=<base64 public key>"`.
+`-ldflags "-X github.com/mahyarjafary61270-beep/opennn/core/internal/version.Current=<version> -X github.com/mahyarjafary61270-beep/opennn/core/internal/signing.Key=<base64 public key>"`.
 
 The ordinary test suite uses local fixtures and synthetic credentials. Real account tests require separate, explicit opt-in.
 

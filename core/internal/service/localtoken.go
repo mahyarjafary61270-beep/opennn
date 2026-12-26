@@ -9,7 +9,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/securefile"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/securefile"
 )
 
 // localTokenHeader carries the local API token. Local clients that can read

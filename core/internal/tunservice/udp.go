@@ -8,11 +8,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/egress"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/tun"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/tunapi"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/tunstack"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/egress"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/tun"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/tunstack"
 )
 
 // UDP in the TUN: a flow is one app port's packets. Its program may skip the

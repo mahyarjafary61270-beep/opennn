@@ -44,9 +44,9 @@ AppName={#AppName}
 AppVersion={#AppVersion}
 AppVerName={#AppName} {#AppVersion}
 AppPublisher=Mahyar
-AppPublisherURL=https://github.com/mahyarrt5423r686/phoenix-vpn
-AppSupportURL=https://github.com/mahyarrt5423r686/phoenix-vpn/issues
-AppUpdatesURL=https://github.com/mahyarrt5423r686/phoenix-vpn/releases
+AppPublisherURL=https://github.com/mahyarjafary61270-beep/opennn
+AppSupportURL=https://github.com/mahyarjafary61270-beep/opennn/issues
+AppUpdatesURL=https://github.com/mahyarjafary61270-beep/opennn/releases
 VersionInfoVersion={#AppVersion}
 DefaultDirName={code:DefaultDir}
 ; The folder is asked on the first install only; an update goes where the

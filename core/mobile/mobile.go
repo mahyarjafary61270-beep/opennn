@@ -18,13 +18,13 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/config"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/netstate"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/securefile"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/service"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/tun"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/warp"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/netstate"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/securefile"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/service"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/tun"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/warp"
 )
 
 var (

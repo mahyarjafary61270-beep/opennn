@@ -18,9 +18,9 @@ import (
 	"github.com/quic-go/quic-go"
 	"github.com/quic-go/quic-go/http3"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/controlplane"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/egress"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/egress"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
 )
 
 var errProxyHTTP3Unavailable = errors.New("proxy did not negotiate HTTP/3")

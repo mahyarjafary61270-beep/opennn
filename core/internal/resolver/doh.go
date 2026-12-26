@@ -14,7 +14,7 @@ import (
 
 	"golang.org/x/net/dns/dnsmessage"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/egress"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/egress"
 )
 
 const (

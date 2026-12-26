@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/proxy"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/tun"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/tunapi"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/tun"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/tunapi"
 )
 
 // testUDPPorts is the shape of the core's list, without QUIC.

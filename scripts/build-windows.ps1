@@ -70,8 +70,8 @@ try {
     $env:APP_VERSION = $version
     go generate ./cmd/phoenix-vpn-core
     if ($LASTEXITCODE -ne 0) { throw 'go generate failed' }
-    $ldflags = "-s -w -X github.com/mahyarrt5423r686/phoenix-vpn/core/internal/version.Current=$version"
-    if ($public) { $ldflags += " -X github.com/mahyarrt5423r686/phoenix-vpn/core/internal/signing.Key=$public" }
+    $ldflags = "-s -w -X github.com/mahyarjafary61270-beep/opennn/core/internal/version.Current=$version"
+    if ($public) { $ldflags += " -X github.com/mahyarjafary61270-beep/opennn/core/internal/signing.Key=$public" }
     # Optional local build settings (scripts\build-local.ps1), for a machine
     # that is set up to add its own. Without that file the ordinary client is
     # built, which is what this repository's sources make on their own.

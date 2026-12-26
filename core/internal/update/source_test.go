@@ -176,7 +176,7 @@ func TestUpdatesComeThroughAMirrorWhenGitHubIsFiltered(t *testing.T) {
 	name := "Phoenix-VPN-Windows-x64.zip"
 	renamePackage(r, name)
 	signVersion(r, r.version)
-	github := "https://github.com/mahyarrt5423r686/phoenix-vpn/releases/download/v1.2.3/"
+	github := "https://github.com/mahyarjafary61270-beep/opennn/releases/download/v1.2.3/"
 	server := httptest.NewTLSServer(http.HandlerFunc(func(w http.ResponseWriter, req *http.Request) {
 		target, ok := strings.CutPrefix(req.URL.Path, "/good/")
 		if !ok || !strings.HasPrefix(target, github) {

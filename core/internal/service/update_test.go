@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/update"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/update"
 )
 
 // Only the app on this computer may download or install an update, and

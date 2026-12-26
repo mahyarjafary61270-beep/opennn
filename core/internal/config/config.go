@@ -21,11 +21,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/guardian"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/hellosplit"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/resolver"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/routing"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/securefile"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/guardian"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/hellosplit"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/resolver"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/routing"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/securefile"
 )
 
 // CurrentVersion is the config schema version written by this build.

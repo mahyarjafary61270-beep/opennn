@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/securefile"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/securefile"
 )
 
 // The macOS proxy setting, per network service (Wi-Fi, Ethernet, ...), read

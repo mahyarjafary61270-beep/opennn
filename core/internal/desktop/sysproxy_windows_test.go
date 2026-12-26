@@ -10,8 +10,8 @@ import (
 
 	"golang.org/x/sys/windows/registry"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/config"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/service"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/service"
 )
 
 // useTestProxyKeys points the system proxy code at temporary keys under

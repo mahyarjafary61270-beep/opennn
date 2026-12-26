@@ -11,10 +11,10 @@ import (
 
 	utls "github.com/refraction-networking/utls"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/firefoxtls"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/hellosplit"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/resolver"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/firefoxtls"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/hellosplit"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/resolver"
 )
 
 var (

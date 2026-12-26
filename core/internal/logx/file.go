@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/securefile"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/securefile"
 )
 
 // The log folder holds one file per local day, phoenix-vpn-YYYY-MM-DD.log,

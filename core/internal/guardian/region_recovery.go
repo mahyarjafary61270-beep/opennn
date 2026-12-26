@@ -7,7 +7,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/controlplane"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/controlplane"
 )
 
 var regionRecovery struct {

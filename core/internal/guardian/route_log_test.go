@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
 )
 
 // The same route as the last time is not told again at Info; another is.

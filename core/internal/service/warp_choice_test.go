@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/warp"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/warp"
 )
 
 // WARP chosen as the location is for now: everything goes through WARP

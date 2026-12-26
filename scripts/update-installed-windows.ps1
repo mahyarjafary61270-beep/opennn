@@ -55,8 +55,8 @@ try {
     $env:APP_VERSION = $version
     go generate ./cmd/phoenix-vpn-core
     if ($LASTEXITCODE -ne 0) { throw 'go generate failed' }
-    $ldflags = "-s -w -X github.com/mahyarrt5423r686/phoenix-vpn/core/internal/version.Current=$version"
-    if ($public) { $ldflags += " -X github.com/mahyarrt5423r686/phoenix-vpn/core/internal/signing.Key=$public" }
+    $ldflags = "-s -w -X github.com/mahyarjafary61270-beep/opennn/core/internal/version.Current=$version"
+    if ($public) { $ldflags += " -X github.com/mahyarjafary61270-beep/opennn/core/internal/signing.Key=$public" }
     # Optional local build settings (scripts\build-local.ps1), the same seam
     # scripts\build-windows.ps1 uses, so the copy put over an installed one
     # is the same build as a release and not a plainer one. Without that file

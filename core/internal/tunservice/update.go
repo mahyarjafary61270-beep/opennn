@@ -7,7 +7,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/signing"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/signing"
 )
 
 // Updates of the service must be signed with the key built into it

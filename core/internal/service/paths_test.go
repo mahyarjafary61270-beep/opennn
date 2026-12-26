@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/accounts"
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/accounts"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/config"
 )
 
 func TestReconcileAccountOrder(t *testing.T) {

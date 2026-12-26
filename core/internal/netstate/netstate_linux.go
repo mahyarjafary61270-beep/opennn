@@ -10,7 +10,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/egress"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/egress"
 )
 
 // connected looks for a default route (IPv4 or IPv6) on an interface

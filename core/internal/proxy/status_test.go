@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/guardian"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/guardian"
 )
 
 func TestProxyControllerWritesStatusFile(t *testing.T) {

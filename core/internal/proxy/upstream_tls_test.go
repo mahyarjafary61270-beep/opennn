@@ -19,7 +19,7 @@ import (
 
 	utls "github.com/refraction-networking/utls"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/hellosplit"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/hellosplit"
 )
 
 // parsedHello is what a ClientHello record says, as hex lists.

@@ -10,7 +10,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/logx"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/logx"
 )
 
 // watchedConn is the TCP connection under an upstream session's TLS. It

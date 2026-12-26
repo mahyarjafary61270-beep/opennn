@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/config"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/config"
 )
 
 // The settings line names modes and switches, never an address or a login.

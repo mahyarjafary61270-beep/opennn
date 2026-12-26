@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mahyarrt5423r686/phoenix-vpn/core/internal/proxy"
+	"github.com/mahyarjafary61270-beep/opennn/core/internal/proxy"
 )
 
 // Without a running proxy a measurement needs an account for its pass.
