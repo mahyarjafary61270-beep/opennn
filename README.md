@@ -26,13 +26,13 @@
 
 **Phoenix VPN** یک کلاینت دسکتاپ رایگان، متن‌باز و مدرن برای **ویندوز ۶۴ بیتی** است. رابط کاربری آن با الهام از شب سیاه‌چاله‌ای (Obsidian) و طلای مذاب طراحی شده: پنل‌های شیشه‌ای، درخشش‌های گرم، حالت تاریک لوکس و حالت روشن عاجی.
 
-هستهٔ اتصال با **Go** نوشته شده و از حساب‌های Firefox برای عبور امن ترافیک از تونل‌های HTTP/1.1، HTTP/2 و HTTP/3 روی زیرساخت Fastly استفاده می‌کند. رابط کاربری با **Flutter** ساخته شده و کل فرآیند ساخت روی **GitHub Actions** انجام می‌شود.
+هسته‌ی اتصال با **Go** نوشته شده و از حساب‌های Firefox برای عبور امن ترافیک از تونل‌های HTTP/1.1، HTTP/2 و HTTP/3 روی زیرساخت Fastly استفاده می‌کند. رابط کاربری با **Flutter** ساخته شده و کل فرآیند ساخت روی **GitHub Actions** انجام می‌شود.
 
-> این پروژه یک فورک بازطراحی‌شده، ری‌برندشده و فارسی‌سازی‌شده از پروژهٔ متن‌باز [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) است.
+> این پروژه یک فورک بازطراحی‌شده، ری‌برندشده و فارسی‌سازی‌شده از پروژه‌ی متن‌باز [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) است.
 
 ## ✦ دانلود
 
-آخرین نسخه از صفحهٔ [Releases](https://github.com/mahyarjafary61270-beep/opennn/releases/latest) قابل دریافت است:
+آخرین نسخه از صفحه‌ی [Releases](https://github.com/mahyarjafary61270-beep/opennn/releases/latest) قابل دریافت است:
 
 <table align="center">
 <tr>
@@ -41,11 +41,11 @@
 </tr>
 <tr>
 <td><a href="https://github.com/mahyarjafary61270-beep/opennn/releases/latest/download/Phoenix-VPN-Windows-Setup-x64.exe"><img src="https://img.shields.io/badge/Setup-x64-f4b740?style=for-the-badge&logo=windows11&logoColor=0b1020" alt="دانلود Setup x64"></a></td>
-<td><b>نصب‌کنندهٔ ویندوز (پیشنهادی)</b> — نصب آسان، ساخت میان‌بر و ثبت برنامه در لیست برنامه‌های نصب‌شده</td>
+<td><b>نصب‌کننده‌ی ویندوز (پیشنهادی)</b> — نصب آسان، ساخت میان‌بر و ثبت برنامه در لیست برنامه‌های نصب‌شده</td>
 </tr>
 <tr>
 <td><a href="https://github.com/mahyarjafary61270-beep/opennn/releases/latest/download/Phoenix-VPN-Windows-x64.zip"><img src="https://img.shields.io/badge/Portable-x64-2ed3c6?style=for-the-badge&logo=windows11&logoColor=0b1020" alt="دانلود نسخه پرتابل"></a></td>
-<td><b>نسخهٔ پرتابل</b> — فایل ZIP را در هر مسیری استخراج کنید و <code>phoenix-vpn.exe</code> را اجرا کنید</td>
+<td><b>نسخه‌ی پرتابل</b> — فایل ZIP را در هر مسیری استخراج کنید و <code>phoenix-vpn.exe</code> را اجرا کنید</td>
 </tr>
 <tr>
 <td><a href="https://github.com/mahyarjafary61270-beep/opennn/releases/latest/download/SHA256SUMS.txt"><img src="https://img.shields.io/badge/Checksums-SHA256-8b5cf6?style=for-the-badge&logo=shield&logoColor=white" alt="SHA256SUMS.txt"></a></td>
@@ -53,13 +53,13 @@
 </tr>
 </table>
 
-> **نسخهٔ بدون انتشار؟** اگر هنوز نسخه‌ای در Releases نبوده، وارد تب [Actions](https://github.com/mahyarjafary61270-beep/opennn/actions/workflows/build.yml) شوید، آخرین اجرای موفق `Build Windows x64` را باز کنید و از بخش **Artifacts** فایل `phoenix-vpn-windows-x64` را دانلود کنید.
+> **نسخه‌ی بدون انتشار؟** اگر هنوز نسخه‌ای در Releases نبوده، وارد تب [Actions](https://github.com/mahyarjafary61270-beep/opennn/actions/workflows/build.yml) شوید، آخرین اجرای موفق `Build Windows x64` را باز کنید و از بخش **Artifacts** فایل `phoenix-vpn-windows-x64` را دانلود کنید.
 
 ## ✦ ویژگی‌ها
 
-- 🪟 **مخصوص ویندوز ۶۴ بیتی** — بر پایهٔ Flutter + Go، با نصب‌کنندهٔ Inno Setup و نسخهٔ پرتابل
-- ✨ **رابط کاربری لوکس و شیشه‌ای** — تم شبانهٔ Obsidian با جزئیات طلایی، نارنجی و فیروزه‌ای؛ تم روشن عاجی گرم؛ کارت‌های شیشه‌ای و سایدبار برندشده با نشان ققنوس
-- ⚡ **اتصال یک‌کلیکی** — دکمهٔ قدرت با درخشش حالت اتصال و انیمیشن‌های روان
+- 🪟 **مخصوص ویندوز ۶۴ بیتی** — بر پایه‌ی Flutter + Go، با نصب‌کننده‌ی Inno Setup و نسخه‌ی پرتابل
+- ✨ **رابط کاربری لوکس و شیشه‌ای** — تم شبانه‌ی Obsidian با جزئیات طلایی، نارنجی و فیروزه‌ای؛ تم روشن عاجی گرم؛ کارت‌های شیشه‌ای و سایدبار برندشده با نشان ققنوس
+- ⚡ **اتصال یک‌کلیکی** — دکمه‌ی قدرت با درخشش حالت اتصال و انیمیشن‌های روان
 - 🌐 **مدیریت سرورها و حساب‌ها** — چند حساب Firefox، نمایش مصرف حجم، انتخاب سرور و مسیر بهینه
 - 🛡️ **حالت TUN** — عبور ترافیک کل سیستم از تونل VPN با سرویس اختیاری و درخواست دسترسی مدیر
 - 🧭 **مسیریابی هوشمند** — باز شدن مستقیم سایت‌های داخلی بدون VPN برای سرعت بیشتر و مصرف کمتر
@@ -74,18 +74,18 @@
 1. فایل `Phoenix-VPN-Windows-Setup-x64.exe` را دانلود و اجرا کنید.
 2. در اولین اجرا، زبان و کشور خود را انتخاب کنید تا سایت‌های داخلی مستقیم باز شوند.
 3. به بخش **Accounts** بروید و با حساب Firefox خود وارد شوید.
-4. روی دکمهٔ قدرت بزنید و اتصال برقرار می‌شود؛ می‌توانید سرور دلخواه را از **Servers** انتخاب کنید.
-5. برای حالت TUN (اختیاری) از **Settings → Connection** آن را فعال کنید؛ ویندوز برای نصب سرویس TUN اجازهٔ مدیر می‌خواهد.
+4. روی دکمه‌ی قدرت بزنید و اتصال برقرار می‌شود؛ می‌توانید سرور دلخواه را از **Servers** انتخاب کنید.
+5. برای حالت TUN (اختیاری) از **Settings → Connection** آن را فعال کنید؛ ویندوز برای نصب سرویس TUN اجازه‌ی مدیر می‌خواهد.
 
-**نیازمندی‌ها:** Windows 10 نسخهٔ 1607 یا جدیدتر، ۶۴ بیتی. برای نسخهٔ پرتابل، تنظیمات و حساب‌ها کنار فایل اجرایی در پوشهٔ `user-data` نگهداری می‌شوند.
+**نیازمندی‌ها:** Windows 10 نسخه‌ی 1607 یا جدیدتر، ۶۴ بیتی. برای نسخه‌ی پرتابل، تنظیمات و حساب‌ها کنار فایل اجرایی در پوشه‌ی `user-data` نگهداری می‌شوند.
 
 ## ✦ ساخت از سورس
 
-همهٔ بیلدهای سنگین روی **GitHub Actions** انجام می‌شوند و نیازی به نصب Flutter یا Visual Studio روی سیستم شما نیست.
+همه‌ی بیلدهای سنگین روی **GitHub Actions** انجام می‌شوند و نیازی به نصب Flutter یا Visual Studio روی سیستم شما نیست.
 
 ### ساخت خودکار با GitHub Actions
 
-- **بیلد آزمایشی:** هر push به شاخهٔ `main`، هر Pull Request، یا اجرای دستی از تب **Actions → Build Windows x64 → Run workflow**، فایل‌های ZIP و Setup را می‌سازد و در Artifacts قرار می‌دهد.
+- **بیلد آزمایشی:** هر push به شاخه‌ی `main`، هر Pull Request، یا اجرای دستی از تب **Actions → Build Windows x64 → Run workflow**، فایل‌های ZIP و Setup را می‌سازد و در Artifacts قرار می‌دهد.
 - **انتشار رسمی:** یک تگ به شکل `v<version>` (هم‌نام با `version` در `app/pubspec.yaml`) بزنید؛ گردش‌کار فایل‌ها را می‌سازد و یک GitHub Release با نام‌های ثابت ایجاد می‌کند:
 
 ```bash
@@ -108,24 +108,24 @@ git push origin v1.0.24
 pwsh ./scripts/build-windows.ps1
 ```
 
-خروجی‌ها در پوشهٔ `dist/` ساخته می‌شوند:
+خروجی‌ها در پوشه‌ی `dist/` ساخته می‌شوند:
 
-- `Phoenix-VPN-<version>-Windows-x64.zip` — نسخهٔ پرتابل
+- `Phoenix-VPN-<version>-Windows-x64.zip` — نسخه‌ی پرتابل
 - `Phoenix-VPN-<version>-Windows-Setup-x64.exe` — نصب‌کننده
-- `Phoenix-VPN-<version>/` — پوشهٔ اجرایی همراه هسته و سرویس TUN
+- `Phoenix-VPN-<version>/` — پوشه‌ی اجرایی همراه هسته و سرویس TUN
 
 ## ✦ ساختار پروژه
 
 ```text
 phoenix-vpn/
 ├─ app/                     # اپلیکیشن Flutter ویندوز (رابط کاربری، تم، l10n، تست‌ها)
-│  ├─ lib/ui/phoenix_theme.dart   # پالت Obsidian/Gold، تم اصلی و پس‌زمینهٔ شیشه‌ای
-│  ├─ lib/ui/overview_page.dart   # صفحهٔ اصلی و دکمهٔ اتصال
-│  ├─ lib/ui/welcome_page.dart    # صفحهٔ خوش‌آمدگویی
+│  ├─ lib/ui/phoenix_theme.dart   # پالت Obsidian/Gold، تم اصلی و پس‌زمینه‌ی شیشه‌ای
+│  ├─ lib/ui/overview_page.dart   # صفحه‌ی اصلی و دکمه‌ی اتصال
+│  ├─ lib/ui/welcome_page.dart    # صفحه‌ی خوش‌آمدگویی
 │  ├─ lib/app_info.dart           # مخزن، آدرس مانیفست آپدیت و بررسی نسخه
 │  ├─ assets/                     # لوگو، پرچم‌ها، فونت‌ها و آیکون‌ها
-│  └─ windows/                    # Runner ویندوز و نصب‌کنندهٔ Inno Setup
-├─ core/                    # هستهٔ Go: پروکسی، تونل‌ها، WARP، آپدیت و سرویس TUN
+│  └─ windows/                    # Runner ویندوز و نصب‌کننده‌ی Inno Setup
+├─ core/                    # هسته‌ی Go: پروکسی، تونل‌ها، WARP، آپدیت و سرویس TUN
 ├─ scripts/                 # build-windows.ps1، build-windows-tun.ps1 و ...
 ├─ docs/                    # تصاویر، راهنمای Relay و ورود با مرورگر
 └─ .github/workflows/       # گردش‌کار Build Windows x64 (تست، بیلد، انتشار)
@@ -133,9 +133,9 @@ phoenix-vpn/
 
 ## ✦ سلب مسئولیت و مجوز
 
-- این پروژه یک **پروژهٔ غیررسمی و مستقل** است و هیچ وابستگی، حمایت یا تأییدی از سوی **Mozilla** یا **Cloudflare** ندارد.
+- این پروژه یک **پروژه‌ی غیررسمی و مستقل** است و هیچ وابستگی، حمایت یا تاییدی از سوی **Mozilla** یا **Cloudflare** ندارد.
 - «Firefox» و «Mozilla» علامت‌های تجاری بنیاد Mozilla هستند؛ «Cloudflare» و «WARP» متعلق به Cloudflare, Inc. هستند. استفاده از نام آن‌ها فقط برای توصیف عملکرد فنی است.
-- کد این پروژه تحت مجوز **[GNU General Public License v3.0](LICENSE)** منتشر می‌شود. حقوق پروژهٔ اصلی [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) و مشارکت‌کنندگان آن محفوظ است.
+- کد این پروژه تحت مجوز **[GNU General Public License v3.0](LICENSE)** منتشر می‌شود. حقوق پروژه‌ی اصلی [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) و مشارکت‌کنندگان آن محفوظ است.
 
 ## ✦ سازنده
 
