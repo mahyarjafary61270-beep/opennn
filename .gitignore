@@ -35,6 +35,8 @@ key.properties
 .env
 .env.*
 *.pem
+# Public root certificates the core embeds (no key): source.
+!/core/mobile/extra-roots.pem
 *.p12
 *.p8
 *.mobileprovision
